@@ -145,3 +145,9 @@ This model can be replicated for:
    •   SG FINANCIAL GRID
    •   SG VITALS / SG PULSE
    •   SG ECOSYSTEM as a whole
+
+## Index
+
+The contents of this repository, in reading order:
+
+This repository contains no documents beyond this README.
